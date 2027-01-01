@@ -3,13 +3,13 @@ import { resolve } from 'node:path';
 import { bootstrap } from './bootstrap';
 import { loadSettings } from './infrastructure/config';
 
-async function main() {
+export async function main() {
   dotenv.config({ path: [resolve(process.cwd(), '.env'), resolve(__dirname, '../.env'), resolve(__dirname, '../../.env')], quiet: true });
   const settings = await loadSettings();
   const runtime = await bootstrap(settings, resolve(__dirname, '../../frontend/dist'));
   await runtime.app.listen(settings.port, '0.0.0.0');
   const address = runtime.app.getHttpServer().address();
-  console.log(`FX & Crypto Dashboard listening on port ${typeof address === 'object' && address ? address.port : settings.port} (data: ${settings.dataMode}, AI: ${settings.aiMode})`);
+  console.log('FX & Crypto Dashboard listening on port ' + (typeof address === 'object' && address ? address.port : settings.port) + ' (data: ' + settings.dataMode + ', AI: ' + settings.aiMode + ')');
   let stopping = false;
   const stop = async () => {
     if (stopping) return;
