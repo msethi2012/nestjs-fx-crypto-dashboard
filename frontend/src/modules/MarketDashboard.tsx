@@ -138,7 +138,7 @@ export function MarketDashboard({ info, kind }: { info: ModuleInfo; kind: 'fx' |
                   const saved = data.watchlist.includes(a.symbol);
                   return <tr key={a.symbol} data-testid={'asset-' + a.symbol} className={a.symbol === current.symbol ? 'active-row' : ''}>
                     <td><button className={'star ' + (saved ? 'saved' : '')} aria-label={'Watch ' + a.symbol} aria-pressed={saved} onClick={() => toggle(a.symbol)}>{saved ? '★' : '☆'}</button></td>
-                    <td><button className="asset-button" onClick={() => setSelected(a.symbol)}><strong>{a.symbol}</strong><span>{a.name}</span></button></td>
+                    <td><button className="asset-button" aria-label={a.symbol + ' ' + a.name} onClick={() => setSelected(a.symbol)}><strong>{a.symbol}</strong><span>{a.name}</span></button></td>
                     <td className="numeric">{price(a.value)}</td>
                     <td><Delta value={a.dailyChangePercent} /></td>
                     <td><Delta value={a.changePercent} /></td>

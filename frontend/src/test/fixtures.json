@@ -1,0 +1,840 @@
+{
+  "session": {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTg3ODIyNTQsImV4cCI6MTc5ODgyNTQ1NCwiaXNzIjoiZngtY3J5cHRvLWRhc2hib2FyZCIsInN1YiI6IjY2YTcyYmQyLWIxZDEtNGZjNy04YjA1LWFhZWIyZDVmMTljZCJ9.9BmyqVEh9INw9Xjv72BFDffoIwtdieQqRNMwSD8J_ng",
+    "user": {
+      "id": "66a72bd2-b1d1-4fc7-8b05-aaeb2d5f19cd",
+      "email": "demo@example.com",
+      "name": "Demo User"
+    }
+  },
+  "modules": {
+    "modules": [
+      {
+        "id": "fx",
+        "title": "Currency Exchange",
+        "description": "Compare exchange rates, review currency trends and convert amounts."
+      },
+      {
+        "id": "crypto",
+        "title": "Crypto Markets",
+        "description": "Track cryptocurrency prices, volatility and drawdowns with AI analysis."
+      }
+    ]
+  },
+  "fx": {
+    "base": "USD",
+    "asOf": "2026-12-31",
+    "source": "Frankfurter (ECB reference rates)",
+    "mode": "mock",
+    "recordedAt": "2027-01-01T05:38:25.578Z",
+    "currencies": {
+      "USD": "US Dollar",
+      "EUR": "Euro",
+      "GBP": "British Pound",
+      "INR": "Indian Rupee",
+      "JPY": "Japanese Yen",
+      "AUD": "Australian Dollar",
+      "CAD": "Canadian Dollar",
+      "CHF": "Swiss Franc",
+      "CNY": "Chinese Yuan"
+    },
+    "watchlist": [
+      "EUR",
+      "GBP",
+      "INR",
+      "JPY"
+    ],
+    "rates": [
+      {
+        "symbol": "EUR",
+        "name": "Euro",
+        "rate": 0.94473,
+        "dailyChangePercent": 0.11,
+        "changePercent": 2.56,
+        "high": 0.94473,
+        "low": 0.91912,
+        "average7": 0.938551,
+        "volatilityPercent": 4.37,
+        "maxDrawdownPercent": -0.73,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 0.92115
+          },
+          {
+            "date": "2026-12-07",
+            "value": 0.92039
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.92123
+          },
+          {
+            "date": "2026-12-15",
+            "value": 0.93171
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.93423
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.9365
+          },
+          {
+            "date": "2026-12-29",
+            "value": 0.93791
+          },
+          {
+            "date": "2026-12-31",
+            "value": 0.94473
+          }
+        ]
+      },
+      {
+        "symbol": "GBP",
+        "name": "British Pound",
+        "rate": 0.78696,
+        "dailyChangePercent": -0.06,
+        "changePercent": 2.46,
+        "high": 0.78747,
+        "low": 0.76645,
+        "average7": 0.783953,
+        "volatilityPercent": 4.78,
+        "maxDrawdownPercent": -0.75,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 0.7681
+          },
+          {
+            "date": "2026-12-07",
+            "value": 0.77009
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.76848
+          },
+          {
+            "date": "2026-12-15",
+            "value": 0.7797
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.78146
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.78357
+          },
+          {
+            "date": "2026-12-29",
+            "value": 0.78236
+          },
+          {
+            "date": "2026-12-31",
+            "value": 0.78696
+          }
+        ]
+      },
+      {
+        "symbol": "INR",
+        "name": "Indian Rupee",
+        "rate": 93.53,
+        "dailyChangePercent": -0.16,
+        "changePercent": 0.58,
+        "high": 93.68,
+        "low": 92,
+        "average7": 93.261429,
+        "volatilityPercent": 3.98,
+        "maxDrawdownPercent": -1.06,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 92.99
+          },
+          {
+            "date": "2026-12-07",
+            "value": 92.73
+          },
+          {
+            "date": "2026-12-10",
+            "value": 92.78
+          },
+          {
+            "date": "2026-12-15",
+            "value": 92
+          },
+          {
+            "date": "2026-12-18",
+            "value": 92.31
+          },
+          {
+            "date": "2026-12-23",
+            "value": 92.85
+          },
+          {
+            "date": "2026-12-29",
+            "value": 93.58
+          },
+          {
+            "date": "2026-12-31",
+            "value": 93.53
+          }
+        ]
+      },
+      {
+        "symbol": "JPY",
+        "name": "Japanese Yen",
+        "rate": 162.6,
+        "dailyChangePercent": 0.04,
+        "changePercent": 0.77,
+        "high": 162.79,
+        "low": 160.35,
+        "average7": 162.268571,
+        "volatilityPercent": 4.5,
+        "maxDrawdownPercent": -0.63,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 161.36
+          },
+          {
+            "date": "2026-12-07",
+            "value": 160.43
+          },
+          {
+            "date": "2026-12-10",
+            "value": 161.2
+          },
+          {
+            "date": "2026-12-15",
+            "value": 162.04
+          },
+          {
+            "date": "2026-12-18",
+            "value": 161.5
+          },
+          {
+            "date": "2026-12-23",
+            "value": 161.76
+          },
+          {
+            "date": "2026-12-29",
+            "value": 162.79
+          },
+          {
+            "date": "2026-12-31",
+            "value": 162.6
+          }
+        ]
+      },
+      {
+        "symbol": "AUD",
+        "name": "Australian Dollar",
+        "rate": 1.5427,
+        "dailyChangePercent": -0.14,
+        "changePercent": 2.21,
+        "high": 1.5623,
+        "low": 1.5094,
+        "average7": 1.539429,
+        "volatilityPercent": 6.98,
+        "maxDrawdownPercent": -1.78,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 1.5094
+          },
+          {
+            "date": "2026-12-07",
+            "value": 1.517
+          },
+          {
+            "date": "2026-12-10",
+            "value": 1.5187
+          },
+          {
+            "date": "2026-12-15",
+            "value": 1.5523
+          },
+          {
+            "date": "2026-12-18",
+            "value": 1.546
+          },
+          {
+            "date": "2026-12-23",
+            "value": 1.5393
+          },
+          {
+            "date": "2026-12-29",
+            "value": 1.5368
+          },
+          {
+            "date": "2026-12-31",
+            "value": 1.5427
+          }
+        ]
+      },
+      {
+        "symbol": "CAD",
+        "name": "Canadian Dollar",
+        "rate": 1.4434,
+        "dailyChangePercent": -0.05,
+        "changePercent": 1.24,
+        "high": 1.4444,
+        "low": 1.4217,
+        "average7": 1.4387,
+        "volatilityPercent": 4.04,
+        "maxDrawdownPercent": -0.65,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 1.4257
+          },
+          {
+            "date": "2026-12-07",
+            "value": 1.4217
+          },
+          {
+            "date": "2026-12-10",
+            "value": 1.4307
+          },
+          {
+            "date": "2026-12-15",
+            "value": 1.4432
+          },
+          {
+            "date": "2026-12-18",
+            "value": 1.4437
+          },
+          {
+            "date": "2026-12-23",
+            "value": 1.4381
+          },
+          {
+            "date": "2026-12-29",
+            "value": 1.4384
+          },
+          {
+            "date": "2026-12-31",
+            "value": 1.4434
+          }
+        ]
+      },
+      {
+        "symbol": "CHF",
+        "name": "Swiss Franc",
+        "rate": 0.87,
+        "dailyChangePercent": 0.1,
+        "changePercent": 2.4,
+        "high": 0.87126,
+        "low": 0.84853,
+        "average7": 0.86672,
+        "volatilityPercent": 4.6,
+        "maxDrawdownPercent": -0.74,
+        "trend": "rising",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 0.84958
+          },
+          {
+            "date": "2026-12-07",
+            "value": 0.85219
+          },
+          {
+            "date": "2026-12-10",
+            "value": 0.85896
+          },
+          {
+            "date": "2026-12-15",
+            "value": 0.86844
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.86818
+          },
+          {
+            "date": "2026-12-23",
+            "value": 0.86617
+          },
+          {
+            "date": "2026-12-29",
+            "value": 0.86682
+          },
+          {
+            "date": "2026-12-31",
+            "value": 0.87
+          }
+        ]
+      },
+      {
+        "symbol": "CNY",
+        "name": "Chinese Yuan",
+        "rate": 6.6665,
+        "dailyChangePercent": 0.07,
+        "changePercent": 0.09,
+        "high": 6.7118,
+        "low": 6.6587,
+        "average7": 6.681843,
+        "volatilityPercent": 2.14,
+        "maxDrawdownPercent": -0.74,
+        "trend": "stable",
+        "points": [
+          {
+            "date": "2026-12-02",
+            "value": 6.6605
+          },
+          {
+            "date": "2026-12-07",
+            "value": 6.6657
+          },
+          {
+            "date": "2026-12-10",
+            "value": 6.6722
+          },
+          {
+            "date": "2026-12-15",
+            "value": 6.6986
+          },
+          {
+            "date": "2026-12-18",
+            "value": 6.7038
+          },
+          {
+            "date": "2026-12-23",
+            "value": 6.703
+          },
+          {
+            "date": "2026-12-29",
+            "value": 6.6726
+          },
+          {
+            "date": "2026-12-31",
+            "value": 6.6665
+          }
+        ]
+      }
+    ]
+  },
+  "crypto": {
+    "coins": [
+      {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "price": 49082.22,
+        "dailyChangePercent": -4.42,
+        "high24h": 51369.38,
+        "low24h": 48800,
+        "volume24h": 13624.91082054,
+        "volumeUsd24h": 668740870.37,
+        "changePercent": -6.94,
+        "high": 52752.73,
+        "low": 43021.46,
+        "average7": 49128.847143,
+        "volatilityPercent": 85.02,
+        "maxDrawdownPercent": -18.45,
+        "trend": "falling",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "value": 52752.73
+          },
+          {
+            "date": "2026-12-06",
+            "value": 46390.51
+          },
+          {
+            "date": "2026-12-09",
+            "value": 50438.99
+          },
+          {
+            "date": "2026-12-12",
+            "value": 47606.49
+          },
+          {
+            "date": "2026-12-15",
+            "value": 44237.8
+          },
+          {
+            "date": "2026-12-18",
+            "value": 45696.65
+          },
+          {
+            "date": "2026-12-21",
+            "value": 44995.99
+          },
+          {
+            "date": "2026-12-24",
+            "value": 49181.35
+          },
+          {
+            "date": "2026-12-27",
+            "value": 49249.08
+          },
+          {
+            "date": "2026-12-30",
+            "value": 49949.03
+          },
+          {
+            "date": "2027-01-01",
+            "value": 49090.43
+          }
+        ],
+        "mode": "mock",
+        "source": "Coinbase Exchange",
+        "asOf": "2027-01-01",
+        "recordedAt": "2027-01-01T05:38:25.578Z"
+      },
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "price": 1591.2,
+        "dailyChangePercent": -3.7,
+        "high24h": 1654.1,
+        "low24h": 1575,
+        "volume24h": 143940.74245451,
+        "volumeUsd24h": 229038509.39,
+        "changePercent": -1.27,
+        "high": 1611.55,
+        "low": 1328.01,
+        "average7": 1578.221429,
+        "volatilityPercent": 79.57,
+        "maxDrawdownPercent": -17.59,
+        "trend": "falling",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "value": 1611.55
+          },
+          {
+            "date": "2026-12-06",
+            "value": 1430.81
+          },
+          {
+            "date": "2026-12-09",
+            "value": 1510.08
+          },
+          {
+            "date": "2026-12-12",
+            "value": 1457.75
+          },
+          {
+            "date": "2026-12-15",
+            "value": 1379.04
+          },
+          {
+            "date": "2026-12-18",
+            "value": 1514.88
+          },
+          {
+            "date": "2026-12-21",
+            "value": 1485.79
+          },
+          {
+            "date": "2026-12-24",
+            "value": 1559.99
+          },
+          {
+            "date": "2026-12-27",
+            "value": 1577.69
+          },
+          {
+            "date": "2026-12-30",
+            "value": 1594.43
+          },
+          {
+            "date": "2027-01-01",
+            "value": 1591.12
+          }
+        ],
+        "mode": "mock",
+        "source": "Coinbase Exchange",
+        "asOf": "2027-01-01",
+        "recordedAt": "2027-01-01T05:38:25.578Z"
+      },
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "price": 59.79,
+        "dailyChangePercent": -2.38,
+        "high24h": 63,
+        "low24h": 58.97,
+        "volume24h": 1796160.36027389,
+        "volumeUsd24h": 107392427.94,
+        "changePercent": -12.94,
+        "high": 68.65,
+        "low": 54.15,
+        "average7": 59.835714,
+        "volatilityPercent": 85.35,
+        "maxDrawdownPercent": -21.12,
+        "trend": "falling",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "value": 68.65
+          },
+          {
+            "date": "2026-12-06",
+            "value": 61.15
+          },
+          {
+            "date": "2026-12-09",
+            "value": 62.36
+          },
+          {
+            "date": "2026-12-12",
+            "value": 57.09
+          },
+          {
+            "date": "2026-12-15",
+            "value": 54.83
+          },
+          {
+            "date": "2026-12-18",
+            "value": 57.68
+          },
+          {
+            "date": "2026-12-21",
+            "value": 57.98
+          },
+          {
+            "date": "2026-12-24",
+            "value": 61.18
+          },
+          {
+            "date": "2026-12-27",
+            "value": 59.76
+          },
+          {
+            "date": "2026-12-30",
+            "value": 60.34
+          },
+          {
+            "date": "2027-01-01",
+            "value": 59.77
+          }
+        ],
+        "mode": "mock",
+        "source": "Coinbase Exchange",
+        "asOf": "2027-01-01",
+        "recordedAt": "2027-01-01T05:38:25.578Z"
+      },
+      {
+        "symbol": "XRP",
+        "name": "XRP",
+        "price": 0.7392,
+        "dailyChangePercent": -3.67,
+        "high24h": 0.7686,
+        "low24h": 0.7311,
+        "volume24h": 89545689.064387,
+        "volumeUsd24h": 66192173.36,
+        "changePercent": -12.96,
+        "high": 0.8494,
+        "low": 0.7327,
+        "average7": 0.764171,
+        "volatilityPercent": 70.96,
+        "maxDrawdownPercent": -13.74,
+        "trend": "falling",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "value": 0.8494
+          },
+          {
+            "date": "2026-12-06",
+            "value": 0.7693
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.8152
+          },
+          {
+            "date": "2026-12-12",
+            "value": 0.7771
+          },
+          {
+            "date": "2026-12-15",
+            "value": 0.7406
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.7701
+          },
+          {
+            "date": "2026-12-21",
+            "value": 0.7535
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.8107
+          },
+          {
+            "date": "2026-12-27",
+            "value": 0.789
+          },
+          {
+            "date": "2026-12-30",
+            "value": 0.7564
+          },
+          {
+            "date": "2027-01-01",
+            "value": 0.7393
+          }
+        ],
+        "mode": "mock",
+        "source": "Coinbase Exchange",
+        "asOf": "2027-01-01",
+        "recordedAt": "2027-01-01T05:38:25.578Z"
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "price": 0.12406,
+        "dailyChangePercent": -3.94,
+        "high24h": 0.13097,
+        "low24h": 0.12293,
+        "volume24h": 164970837.19184092,
+        "volumeUsd24h": 20466282.06,
+        "changePercent": -11.73,
+        "high": 0.14052,
+        "low": 0.11767,
+        "average7": 0.124524,
+        "volatilityPercent": 73.56,
+        "maxDrawdownPercent": -16.26,
+        "trend": "falling",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "value": 0.14052
+          },
+          {
+            "date": "2026-12-06",
+            "value": 0.12893
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.13064
+          },
+          {
+            "date": "2026-12-12",
+            "value": 0.12341
+          },
+          {
+            "date": "2026-12-15",
+            "value": 0.11952
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.13113
+          },
+          {
+            "date": "2026-12-21",
+            "value": 0.12593
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.13105
+          },
+          {
+            "date": "2026-12-27",
+            "value": 0.12371
+          },
+          {
+            "date": "2026-12-30",
+            "value": 0.12639
+          },
+          {
+            "date": "2027-01-01",
+            "value": 0.12403
+          }
+        ],
+        "mode": "mock",
+        "source": "Coinbase Exchange",
+        "asOf": "2027-01-01",
+        "recordedAt": "2027-01-01T05:38:25.578Z"
+      },
+      {
+        "symbol": "DOGE",
+        "name": "Dogecoin",
+        "price": 0.04602,
+        "dailyChangePercent": -4.48,
+        "high24h": 0.04831,
+        "low24h": 0.04572,
+        "volume24h": 86349226.4,
+        "volumeUsd24h": 3973791.4,
+        "changePercent": -18.24,
+        "high": 0.05631,
+        "low": 0.04402,
+        "average7": 0.04709,
+        "volatilityPercent": 92.54,
+        "maxDrawdownPercent": -21.83,
+        "trend": "falling",
+        "points": [
+          {
+            "date": "2026-12-03",
+            "value": 0.05631
+          },
+          {
+            "date": "2026-12-06",
+            "value": 0.04903
+          },
+          {
+            "date": "2026-12-09",
+            "value": 0.04936
+          },
+          {
+            "date": "2026-12-12",
+            "value": 0.04756
+          },
+          {
+            "date": "2026-12-15",
+            "value": 0.04413
+          },
+          {
+            "date": "2026-12-18",
+            "value": 0.0479
+          },
+          {
+            "date": "2026-12-21",
+            "value": 0.04769
+          },
+          {
+            "date": "2026-12-24",
+            "value": 0.05018
+          },
+          {
+            "date": "2026-12-27",
+            "value": 0.048
+          },
+          {
+            "date": "2026-12-30",
+            "value": 0.04698
+          },
+          {
+            "date": "2027-01-01",
+            "value": 0.04604
+          }
+        ],
+        "mode": "mock",
+        "source": "Coinbase Exchange",
+        "asOf": "2027-01-01",
+        "recordedAt": "2027-01-01T05:38:25.578Z"
+      }
+    ],
+    "mode": "mock",
+    "source": "Coinbase Exchange",
+    "asOf": "2027-01-01",
+    "watchlist": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ]
+  }
+}
