@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 const currencies = ['EUR', 'GBP', 'INR', 'JPY', 'AUD', 'CAD', 'CHF', 'CNY'];
 const coins = ['BTC', 'ETH', 'SOL', 'XRP', 'ADA', 'DOGE'];
 
-async function get(url: string): Promise<any> {
+async function get(url: string): Promise<unknown> {
   const response = await fetch(url, { headers: { 'User-Agent': 'fx-crypto-dashboard/1.0', Accept: 'application/json' }, signal: AbortSignal.timeout(20000) });
   if (!response.ok) throw new Error(url + ' returned ' + response.status);
   return response.json();
@@ -21,7 +21,7 @@ async function main() {
     const base = 'https://api.exchange.coinbase.com/products/' + coin + '-USD';
     const stats = await get(base + '/stats');
     const candles = await get(base + '/candles?granularity=86400');
-    crypto[coin] = { stats, candles: candles.slice(0, 90) };
+    crypto[coin] = { stats, candles: (candles as unknown[]).slice(0, 90) };
     await new Promise((r) => setTimeout(r, 350));
   }
   const dir = resolve(process.cwd(), 'fixtures');
