@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+*.log
+playwright-report/
+test-results/
+.DS_Store
+backend/data/

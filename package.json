@@ -1,0 +1,30 @@
+{
+  "name": "nestjs-fx-crypto-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "start": "npm start -w backend",
+    "test": "npm run test:coverage -w backend && npm run test -w frontend",
+    "test:backend": "npm run test:coverage -w backend",
+    "test:frontend": "npm run test -w frontend",
+    "test:e2e": "npm run e2e -w frontend",
+    "lint": "eslint backend/src backend/tests backend/scripts frontend/src frontend/vite.config.ts frontend/vitest.config.ts frontend/playwright.config.ts frontend/e2e eslint.config.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "typescript-eslint": "^8.46.0",
+    "@eslint/js": "^9.39.1",
+    "globals": "^16.5.0"
+  }
+}
