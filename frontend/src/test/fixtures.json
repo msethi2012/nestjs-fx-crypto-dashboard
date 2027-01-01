@@ -1,6 +1,6 @@
 {
   "session": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3OTg3ODIyNTQsImV4cCI6MTc5ODgyNTQ1NCwiaXNzIjoiZngtY3J5cHRvLWRhc2hib2FyZCIsInN1YiI6IjY2YTcyYmQyLWIxZDEtNGZjNy04YjA1LWFhZWIyZDVmMTljZCJ9.9BmyqVEh9INw9Xjv72BFDffoIwtdieQqRNMwSD8J_ng",
+    "token": "frontend-test-session",
     "user": {
       "id": "66a72bd2-b1d1-4fc7-8b05-aaeb2d5f19cd",
       "email": "demo@example.com",
